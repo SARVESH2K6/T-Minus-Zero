@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>T Minus Zero</title><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><style>/* STYLE */</style></head>
+<body><canvas id="view"></canvas>
+<section id="hud">
+ <header><div id="wallet"><div class="chip"><i data-icon="coin"></i><b id="cash">$0</b></div><div class="chip"><i data-icon="gem"></i><b id="gems">0</b></div></div><div id="rankline"><span id="rank"></span><span id="dim"></span></div></header>
+ <div id="logo"><span>T MINUS</span><strong>ZERO</strong><svg viewBox="0 0 64 76"><g stroke="#101f43" stroke-width="4" stroke-linejoin="round"><path d="m23 46-18 25 28-17" fill="#ff8d14"/><path d="M25 23Q6 18 4 41l17-2 10 13 4 14Q56 56 48 38" fill="#ff493b"/><path d="M14 39Q23 7 57 4q4 34-25 49Z" fill="#ffffff"/><path d="M36 9q11-6 21-5l-1 21Z" fill="#ff493b"/><circle cx="36" cy="27" r="8" fill="#1fcbff"/></g></svg></div>
+ <div id="flight"></div>
+ <div id="quick"><button data-page="G" title="Co-op rooms" id="co"><i data-icon="crew"></i><span id="code">Co-op</span></button><button id="mute" title="Sound [M]"></button><button data-page="H" title="Controls" id="help">?</button></div>
+ <aside id="ladder"><div id="ticks"></div><div id="climber"><i data-icon="pilot"></i></div><div id="alt">0 m</div></aside>
+ <nav id="rail"></nav>
+ <div id="scores"></div>
+ <div id="toast"></div>
+ <div id="target"></div>
+ <footer><button id="act"></button><div id="gauge"><div id="fuelbar"></div><b id="fuel"></b><i data-icon="pack"></i></div><div id="tank"><i data-icon="ship"></i><span></span></div></footer>
+ <div id="record"><i data-icon="cup"></i><div>PERSONAL BEST<b id="best">0 m</b></div></div>
+ <div id="keys"><kbd>WASD</kbd> Move　 <kbd>Space</kbd> Jump　 Drag to orbit</div>
+ <div id="stick"><div></div></div><button id="jump">↑</button>
+</section>
+<dialog id="modal"><button id="cross" aria-label="Close">×</button><main></main></dialog>
+<script>/* GAME */</script></body></html>

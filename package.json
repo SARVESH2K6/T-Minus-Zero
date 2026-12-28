@@ -1,0 +1,17 @@
+{
+  "name": "t-minus-zero",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node build.mjs",
+    "test": "node test.js && node network.test.js"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "ws": "8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
