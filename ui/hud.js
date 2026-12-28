@@ -254,13 +254,15 @@ export class HUD {
           ' / 4 pilots. Fuel above 10% before the group countdown.</p>' +
           btn('copy', 'Copy code', 'wide blue') +
           (net.host ? btn('race', 'Start synchronized launch', 'wide green') : '') +
-          btn('leave', net.host ? 'End room' : 'Leave room', 'wide')
+          btn('leave', net.host && !net.patchRooms ? 'End room' : 'Leave room', 'wide')
       } else
         html =
           '<p>Each pilot gets their own pad. ' +
-          (location.protocol === 'file:'
-            ? 'Open the file in another tab, or use the bundled room server for other devices.'
-            : 'Open the same room server URL on each device.') +
+          (net.patchRooms
+            ? 'Share your six-character room code with up to three friends.'
+            : location.protocol === 'file:'
+              ? 'Open the file in another tab, or use the bundled room server for other devices.'
+              : 'Open the same room server URL on each device.') +
           '</p>' +
           btn('host', 'Host room', 'wide green') +
           '<div class="flex"><input id="roominput" maxlength="6" placeholder="CODE">' +

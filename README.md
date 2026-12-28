@@ -44,6 +44,8 @@ Travel between unlocked worlds with T. Reach the Corona Temple in Astral Void fo
 
 ## Crew rooms
 
+On Patch, press **G** to host or join with a six-character code. Patch handles connections and transfers hosting when the host leaves. Run `npm run build:patch` to produce `dist/index.html` for the Patch player. The regular build uses the local options below.
+
 Each pilot has their own pad and progress. The host can start a synchronized countdown from the crew menu. Each participant must be on the launch island with fuel above 10%. The scoreboard shows each pilot’s current altitude.
 
 - **Same browser** — Open the same HTML file in two to four tabs. Host with G, then enter the six characters in the other tabs. This relies on browser support for BroadcastChannel on local files.

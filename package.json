@@ -5,6 +5,7 @@
   "scripts": {
     "start": "node server.cjs",
     "build": "node build.mjs",
+    "build:patch": "node build.mjs --patch",
     "test": "node test.js && node network.test.js"
   },
   "dependencies": {
